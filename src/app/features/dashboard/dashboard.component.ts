@@ -390,7 +390,9 @@ export class DashboardComponent implements OnInit, AfterViewInit, OnDestroy {
           data: values.map(v => v === 0 ? null : v),
           backgroundColor: barColors,
           borderRadius: 4,
-          borderSkipped: false
+          borderSkipped: false,
+          barPercentage: 0.55,
+          categoryPercentage: 0.75
         }]
       },
       options: {

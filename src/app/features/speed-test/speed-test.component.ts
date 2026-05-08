@@ -437,7 +437,7 @@ export class SpeedTestComponent implements AfterViewInit, OnDestroy {
       planUpload: u.plan.upload
     }).subscribe({
       next: () => this.autoSaved.set(true),
-      error: (err) => console.error('[SpeedTest] Failed to save results:', err.status, err.message)
+      error: (err: any) => console.error('[SpeedTest] Failed to save results:', err.status, err.message)
     });
   }
 

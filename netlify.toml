@@ -1,6 +1,6 @@
 [build]
-  command = "npm ci && npx ng build --configuration production"
-  publish = "dist/netpulse/browser"
+  command = "npm ci && npm run build -- --configuration production"
+  publish = "dist/netpulse"
 
 [build.environment]
   NODE_VERSION = "20"
